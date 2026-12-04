@@ -1,0 +1,76 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Python y bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Pruebas, cobertura y herramientas
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Secretos y variables de entorno (se versiona solo la plantilla)
+.env
+.env.*
+!.env.example
+.envrc
+*.secret
+secrets.*
+.secrets/
+.vault/
+
+# Llaves y certificados privados
+*.pem
+*.key
+*.p12
+*.pfx
+*.der
+*.ppk
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+*_rsa
+
+# Credenciales de servicios y proveedores de nube
+credentials*
+service-account*.json
+.netrc
+.npmrc
+.pypirc
+.aws/
+.azure/
+.gcloud/
+
+# Bases de datos y volcados (pueden contener datos personales)
+instance/
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+*.sql
+
+# Registros
+*.log
+
+# Editores y sistemas operativos
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

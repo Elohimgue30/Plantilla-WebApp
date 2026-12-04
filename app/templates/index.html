@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <h1>{{ title }}</h1>
+  <p>Base mínima para proyectos web con Flask: fábrica de aplicación, blueprints, configuración por entorno y pruebas.</p>
+  <a class="button" href="{{ url_for('home.index') }}">Comenzar</a>
+</section>
+
+<section class="features">
+  <article>
+    <h2>Estructura clara</h2>
+    <p>La lógica está separada en rutas, plantillas y archivos estáticos.</p>
+  </article>
+  <article>
+    <h2>Configurable</h2>
+    <p>Los valores sensibles se leen desde variables de entorno.</p>
+  </article>
+  <article>
+    <h2>Verificable</h2>
+    <p>Las pruebas de humo validan que la aplicación arranca y responde.</p>
+  </article>
+</section>
+{% endblock %}
